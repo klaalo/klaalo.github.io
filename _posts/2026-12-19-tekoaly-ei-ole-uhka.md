@@ -57,6 +57,8 @@ Uskoakseni hän oli Teemu Roos, jonka kuulin lausuvan radiossa jotakuinkin seura
 
 > tekoäly vielä tänä päivänä tarvitsee sähköä toimiakseen - ihminen voi vetää töpselin seinästä
 
+(Tarkennettu julkaisun jälkeen: kyseessä oli Ylen [Uutispodcast](https://areena.yle.fi/1-78774670). -Kyseessä on väliaikainen häiriö)
+
 Tämä oli kuvainnollinen ilmaus siihen, että toisin kuin tieteiselokuvien uhkakuvissa, tekoäly ei nykymaailmassa eikä läheisessä tulevaisuudessakaan toimi ilman ihmisen myötävaikutusta.
 
 Tarkan viittauksen pystyn antamaan Yleisradion [Ykkösaamun keskiviikon 16.12.2026 haastatteluun](https://areena.yle.fi/1-78757819), jossa Digi- ja väestötietoviraston johtava erityisasiantuntija Kimmo Rousku lausui (ohjelman alusta kohdassa 21:15):
