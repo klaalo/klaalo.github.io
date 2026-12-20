@@ -57,7 +57,7 @@ Uskoakseni hän oli Teemu Roos, jonka kuulin lausuvan radiossa jotakuinkin seura
 
 > tekoäly vielä tänä päivänä tarvitsee sähköä toimiakseen - ihminen voi vetää töpselin seinästä
 
-(Tarkennettu julkaisun jälkeen: kyseessä oli Ylen [Uutispodcast](https://areena.yle.fi/1-78774670). -Kyseessä on väliaikainen häiriö)
+(Tarkennettu julkaisun jälkeen: kyseessä oli Ylen [Uutispodcast](https://areena.yle.fi/1-78774670).)
 
 Tämä oli kuvainnollinen ilmaus siihen, että toisin kuin tieteiselokuvien uhkakuvissa, tekoäly ei nykymaailmassa eikä läheisessä tulevaisuudessakaan toimi ilman ihmisen myötävaikutusta.
 
@@ -91,7 +91,7 @@ Myös Muhoksella siis aivan varmasti **on tehty inhimillisiä päätöksiä** en
 
 ## On aika miettiä omaa osuuttasi
 
-Minun tärkein viestini tässä artikkelissa on seuraava. Yksikään ihminen ei tätä tokikaan lue, tai jos lukee, ei ymmärrä, saati jatka tänne asti. Se minun viestini on:
+Minun tärkein viestini tässä artikkelissa on seuraava:
 
 > tekoäly ei ole uhka. Ihminen on
 
@@ -103,7 +103,7 @@ Minä arvostan keskustelussa tosiasioiden tunnistamista ja tunnustamista. Ensisi
 
 > miksi joku kokee tarvetta käyttää tekoälyä pahaan, jos sitä voi käyttää myös hyvään
 
-Yhteiskunnassamme ja maailmassa on paljon eriarvoisuutta. Toiset haluavat enemmän. Toiset haluavat sen, mikä heille kuuluu. Toiset haluavat edes sen, minkä tarvitsevat inhimilliseen elämään.
+Yhteiskunnassamme ja maailmassa on paljon eriarvoisuutta. Yhdet haluavat enemmän. Toiset haluavat sen, mikä heille kuuluu. Kolmannet haluavat edes sen, minkä tarvitsevat inhimilliseen elämään.
 
 Näin joulun alla on aihetta pysähtyä miettimään, kumpi on uhka - tekoäly vai ihminen.
 
